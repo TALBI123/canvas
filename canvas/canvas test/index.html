@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #000000;
+        background-image: radial-gradient(#ffffff33 1px, #00091d 1px);
+        background-size: 20px 20px;
+      }
+      .btn {
+        width: 200px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #4070f4;
+        border-radius: 4px;
+        position: absolute;
+        color: azure;
+        font-family: monospace;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+      }
+      input{
+        position: absolute;
+        left: 45%;
+        top: 10%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="btn">click here</div>
+    <canvas></canvas>
+    <input type="color">
+    <script src="script.js"></script>
+    <script>
+      document.querySelector('input').addEventListener('change',({target}) => {
+        console.log(target.value)
+      })
+    </script>
+  </body>
+</html>
